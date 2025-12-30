@@ -14,8 +14,9 @@ void ADC_INIT(void);						//A/D转换器初始化
 void ADC0INT(void);							//ADC中断服务函数
 void TT1_INT0(void);						//定时器1中断服务函数
 void next_addr(void);						//计算下一个可用RAM的地址
+void prev_addr(void);						//计算上一个RAM地址
 void play(void);							//放音函数
-
+void play_reverse(void);                    //反向放音函数
 // 外部变量声明（在main.c中定义）
 extern unsigned int page;					//下一可存储RAM的页号
 extern unsigned char xdata *addr;			//下一可存储RAM地址
